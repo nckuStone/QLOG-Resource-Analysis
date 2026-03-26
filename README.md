@@ -1,2 +1,2 @@
-# QLOG-Resource-Analysis
-Resource analysis of signed fixed-point quantum logarithm circuits
+# Supplementary of QLOG
+Resource analysis of T-efficient Quantum Leading-Zero/One Counter (QLZC/QLOC) and its circuit implementation
