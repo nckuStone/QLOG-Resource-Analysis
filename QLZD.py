@@ -1405,34 +1405,15 @@ if CIRCUIT_ANALYSIS:
         print("\nFinished drawing quantum circuits.")
     
 if QASM_SliQSim:
-    # print('\nCreate circuit.qasm file...')
-    # import qiskit.qasm2
-    # qiskit.qasm2.dump(circuit, "circuit.qasm")
-    # print('------------------------------------------------------------')
-    # print('SUCCESS: "circuit.qasm" generated.')
-    # print('\nNOTE: This file contains Qiskit-generated gate definitions.')
-    # print('SliQSim may require these to be manually rewritten into its native gate set.')
-    # print('Refer to the SliQSim GitHub page for the required syntax.')
-    # print('------------------------------------------------------------')
-    # print('\nFinish')
+    print('\nCreate circuit.qasm file...')
+    import qiskit.qasm2
+    qiskit.qasm2.dump(circuit, "circuit.qasm")
+    print('------------------------------------------------------------')
+    print('SUCCESS: "circuit.qasm" generated.')
+    print('\nNOTE: This file contains Qiskit-generated gate definitions.')
+    print('SliQSim may require these to be manually rewritten into its native gate set.')
+    print('Refer to the SliQSim GitHub page for the required syntax.')
+    print('------------------------------------------------------------')
+    print('\nFinish')
     
     
-    
-    
-    import sys
-    sys.path.insert(0, "/home/Quantum/QuantumEnv")
-    import SliQSim_Runer
-    from SliQSim_Runer import export_qasm3_rewrite_and_run_sliqsim
-    res = export_qasm3_rewrite_and_run_sliqsim(
-        circuit,                                    # Input QuantumCircuit to export and simulate
-        qasm_path="circuit.qasm",                   # Output QASM filename (written in current working directory)
-        sliqsim_dir="/home/Quantum/SliQSim-master", # Directory where the SliQSim binary is executed (sets subprocess cwd)
-        sim_binary="./SliQSim",                     # Executable name/path used inside sliqsim_dir
-        sim_type=0,                                 # SliQSim --type argument (simulation mode/type selector)
-        shots=1024,                                 # SliQSim --shots argument (number of shots)
-        print_info=True,                            # If True, add --print_info to SliQSim command
-        echo=True,                                  # If True, print SliQSim stdout/stderr automatically
-        echo_cmd=False,                             # If True, print the actual CWD and command line used to run SliQSim
-        echo_on_success_only=False,                 # If True, only echo outputs when returncode == 0
-        remove_gate_definitions=True                # If True, remove 'gate ... { ... }' definitions from QASM after inlining
-    )
