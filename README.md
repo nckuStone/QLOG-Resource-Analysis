@@ -4,9 +4,9 @@
 ---
 
 ### Project Overview
-This repository provides the implementation and detailed resource analysis of **T-efficient Quantum Leading-Zero/One Counters (QLZC/QLOC)**. These components are fundamental for quantum arithmetic operations, particularly in signed fixed-point quantum logarithm circuits, where identifying the leading bit is crucial for normalization and scaling.
+This repository provides the implementation and detailed resource analysis of a **Modular and T-Gate Efficient Architecture for Quantum Leading-Zero/One Counter (QLZOC)**. These components are fundamental for quantum arithmetic operations, playing a critical role in normalization, floating-point units, and logarithmic approximations.
 
-Our implementation focuses on optimizing **T-efficiency**, minimizing both **T-count** and **T-depth** to reduce the overhead in fault-tolerant quantum computing environments.
+Our implementation introduces a **functional polymorphic** design that can be easily toggled between zero and one detection while ensuring seamless scalability. By leveraging a hierarchical merge strategy and fan-out optimization, the proposed architecture reduces the T-depth from $\mathcal{O}(m)$ to $\mathcal{O}(\log_2 m)$. Compared to state-of-the-art designs, this approach achieves a **40.00% reduction in T-count** and a **60.00% reduction in T-depth**, providing a high-performance solution for fault-tolerant quantum computing.
 
 ---
 
