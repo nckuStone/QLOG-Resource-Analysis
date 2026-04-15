@@ -1,4 +1,4 @@
-# Supplementary of QLOG
+# Supplementary of QLZOC
 **Resource analysis of A Modular and T-Gate Efficient Architecture for Quantum Leading-Zero/One Counter and its circuit implementation**
 
 ---
