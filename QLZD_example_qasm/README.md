@@ -5,7 +5,7 @@ The QLZOC example circuits default to an initial input of **0** (32-bit). All in
 To change the input value, apply an `x` gate (X-gate) to the corresponding qubit index at the start of the QASM file.
 
 ### Example
-To initialize the circuit with the value **3** (Decimal), which is **11** (Binary), insert the following lines at the beginning of the code:
+To initialize the circuit with the value **3** (Decimal), which is **00...0011** (Binary), insert the following lines at the beginning of the code:
 
 ```qasm
 OPENQASM 3.0;
