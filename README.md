@@ -35,3 +35,21 @@ For a comprehensive breakdown of T-count, T-depth, qubit overhead, and gate deco
 
 ### References
 * **SliQSim Repository**: [https://github.com/NTU-ALComLab/SliQSim](https://github.com/NTU-ALComLab/SliQSim)
+
+
+## Citation
+
+If you find this work useful in your research, please cite our paper:
+
+**A Modular and T-Gate Efficient Architecture for Quantum Leading-Zero/One Counter** *Lei-Han Yao, Shang-Wei Lin, Yu-Chung Chen, and Yean-Ru Chen (2026)* [arXiv:2604.13943 [quant-ph]](https://arxiv.org/abs/2604.13943)
+
+```bibtex
+@misc{yao2026modulartgateefficientarchitecture,
+      title={A Modular and T-Gate Efficient Architecture for Quantum Leading-Zero/One Counter}, 
+      author={Lei-Han Yao and Shang-Wei Lin and Yu-Chung Chen and Yean-Ru Chen},
+      year={2026},
+      eprint={2604.13943},
+      archivePrefix={arXiv},
+      primaryClass={quant-ph},
+      url={[https://arxiv.org/abs/2604.13943](https://arxiv.org/abs/2604.13943)}, 
+}
